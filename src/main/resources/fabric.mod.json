@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "fakebombs",
+  "version": "${version}",
+  "name": "FakeBombs",
+  "description": "A client-side visual-only player inspector and fake marker mod.",
+  "authors": ["FakeBombs"],
+  "contact": {
+    "sources": "https://github.com/YOUR_NAME/FakeBombs"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.fakebombs.FakeBombsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
